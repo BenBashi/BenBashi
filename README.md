@@ -31,7 +31,7 @@ Backend for a waste-sorting system: classifies images with a ResNet50 model, dri
 | Containers | Docker, Kubernetes |
 | IaC and config | Terraform, Ansible |
 | CI/CD | Jenkins, Git, Bitbucket |
-| Messaging | Kafka, RabbitMQ |
+| Messaging | Kafka, RabbitMQ (basic) |
 | Monitoring | Prometheus, Grafana, Elasticsearch, Kibana, Datadog, CloudWatch |
 | Security | CrowdStrike (basic) |
 | Languages | Python, Bash, PowerShell, Groovy, Java, C, C++, SQL |
