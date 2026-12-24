@@ -11,6 +11,7 @@ I run and improve production environments: cloud infrastructure, CI/CD pipelines
 - **Infrastructure:** managed ECS, EKS, EC2, VPC, load balancers, Auto Scaling and IAM on AWS, my main cloud, with some work on Azure and VMware
 - **Automation:** Terraform, Ansible, Jenkins, Python, Bash and PowerShell
 - **Observability:** Prometheus, Grafana, Elastic and CloudWatch, including a Terraform-based status page covering all company services
+- **Monitoring stack:** managed a Prometheus, Grafana and Alertmanager stack, deployed with an Ansible playbook and Docker Compose. Exporters, alerts and dashboards covered databases, Splunk, RabbitMQ and Elastic cluster status
 - **Production:** deployments, hotfixes and live incidents on Linux and Windows
 
 ## Featured projects
@@ -32,7 +33,7 @@ Backend for a waste-sorting system: classifies images with a ResNet50 model, dri
 | IaC and config | Terraform, Ansible |
 | CI/CD | Jenkins, Git, Bitbucket |
 | Messaging | Kafka, RabbitMQ (basic) |
-| Monitoring | Prometheus, Grafana, Elasticsearch, Kibana, Datadog, CloudWatch |
+| Monitoring | Prometheus, Grafana, Alertmanager, Elasticsearch, Kibana, Splunk, Datadog, CloudWatch |
 | Security | CrowdStrike (basic) |
 | Languages | Python, Bash, PowerShell, Groovy, Java, C, C++, SQL |
 
